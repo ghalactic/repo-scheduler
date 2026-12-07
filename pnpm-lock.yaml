@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@aws-sdk/client-secrets-manager':
         specifier: ^3.1063.0
-        version: 3.1180.0
+        version: 3.1181.0
       '@azure/functions':
         specifier: ^4.14.0
         version: 4.17.1
@@ -243,8 +243,8 @@ importers:
 
 packages:
 
-  '@aws-sdk/client-secrets-manager@3.1180.0':
-    resolution: {integrity: sha512-GB8xE2ls6A++8Mr1cig0LkpacheomKaK/ve5xr0tk0epBk0/Rooh4EFjSK4aumd0D4GChVWdzk20V3jnT1HPuQ==}
+  '@aws-sdk/client-secrets-manager@3.1181.0':
+    resolution: {integrity: sha512-UuFR0yH4onZ8LDyk4B2C8+vY0wd7BxPLK9Am9ZZ+PNAqbNdBHCo6eCARcpUl7m2qfjIgbfsZhyNI5/adjhh2zA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.2':
@@ -2585,7 +2585,7 @@ packages:
 
 snapshots:
 
-  '@aws-sdk/client-secrets-manager@3.1180.0':
+  '@aws-sdk/client-secrets-manager@3.1181.0':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/credential-provider-node': 3.972.99
