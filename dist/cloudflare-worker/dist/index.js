@@ -8276,7 +8276,7 @@ var App = class {
   }
 };
 
-// node_modules/.pnpm/octokit@5.0.5/node_modules/octokit/dist-bundle/index.js
+// node_modules/.pnpm/octokit@5.0.6/node_modules/octokit/dist-bundle/index.js
 var VERSION15 = "0.0.0-development";
 var Octokit2 = Octokit.plugin(
   restEndpointMethods,
